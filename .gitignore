@@ -1,0 +1,61 @@
+#***************************************************************
+# File: .gitignore
+# Description:
+#   Git ignore rules for a C project built with GCC.
+#
+#   Ignores:
+#   - Compiled binaries and object files
+#   - Temporary editor and OS files
+#   - Debugging and profiling outputs
+#
+# Notes:
+#   - Safe for Linux and macOS development
+#   - Does not ignore source code or build scripts
+#***************************************************************
+
+# --- Compiled output ---
+pwcheck
+*.o
+*.out
+*.exe
+*.a
+*.so
+*.dylib
+
+# --- Build directories ---
+build/
+bin/
+
+# --- Debug / profiling ---
+*.gdb
+*.valgrind
+vgcore.*
+gmon.out
+
+# --- Core dumps ---
+core
+core.*
+
+# --- Logs ---
+*.log
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Test artifacts ---
+tests/output/
+tests/tmp/
+
+# --- Coverage reports ---
+*.gcda
+*.gcno
+*.gcov
+coverage/
